@@ -1,0 +1,10 @@
+DS 1
+
+Programs illustrating the use of pointers:
+1) Triple pointer example
+2) Pointer to array (normal and reverse)
+3) Reverse array using pointer and functions
+4) Pointer to 2D array
+5) String concatenation using pointers
+
+(Use C source code as provided in DS 1 PDF)
